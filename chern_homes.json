@@ -1,0 +1,478 @@
+[
+  {
+    "objectName": "Land_House_1B01_Pub",
+    "inGameName": "Land_House_1B01_Pub",
+    "category": "structures",
+    "searchTags": "house, residential, building, pub, tavern, bar, village, brick, public",
+    "dimensionsVisual": [
+      12.87498950958252,
+      9.974530220031738,
+      18.624430656433105
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1b01_pub.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W01",
+    "inGameName": "Land_House_1W01",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, watermelon, red, green",
+    "dimensionsVisual": [
+      11.865280628204346,
+      8.936020612716675,
+      9.549130916595459
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w01.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W02",
+    "inGameName": "Land_House_1W02",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, small_yellow, yellow",
+    "dimensionsVisual": [
+      10.633951663970947,
+      7.28116512298584,
+      9.792320251464844
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w02.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W03",
+    "inGameName": "Land_House_1W03",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, log_cabin, dark_house, cabin",
+    "dimensionsVisual": [
+      7.557300567626953,
+      8.226670742034912,
+      18.095230102539062
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w03.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W04",
+    "inGameName": "Land_House_1W04",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, log_cabin, cabin",
+    "dimensionsVisual": [
+      9.820430755615234,
+      8.537080526351929,
+      19.450830459594727
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w04.jpg",
+    "front_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_1W04_FRONT.png?raw=true",
+    "minus_90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_1W04_MINUS_90.png?raw=true",
+    "90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_1W04_90.png?raw=true",
+    "back_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_1W04_BACK.png?raw=true",
+    "top_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_1W04_TOP.png?raw=true"
+  },
+  {
+    "objectName": "Land_House_1W05",
+    "inGameName": "Land_House_1W05",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, elevated, stilted, split,level, green",
+    "dimensionsVisual": [
+      9.553240776062012,
+      9.753410339355469,
+      14.720721244812012
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w05.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W05_Yellow",
+    "inGameName": "Land_House_1W05_Yellow",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, yellow, yellow_elevated_house, stilted_yellow_house, split_level_yellow_house",
+    "dimensionsVisual": [
+      9.553240776062012,
+      9.753410339355469,
+      14.720721244812012
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w05_yellow.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W06",
+    "inGameName": "Land_House_1W06",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden,  red_elevated_house, stilted_red_house, split_level_red_house",
+    "dimensionsVisual": [
+      9.494850635528564,
+      10.368750095367432,
+      15.508171081542969
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w06.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W07",
+    "inGameName": "Land_House_1W07",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, peach_house, pink_roof_house, pink, peach",
+    "dimensionsVisual": [
+      17.43657112121582,
+      8.835160732269287,
+      14.24236011505127
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w07.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W08",
+    "inGameName": "Land_House_1W08",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, rasta, rhasta, rhasta_house, jamaica_house, yellow, green",
+    "dimensionsVisual": [
+      13.877140045166016,
+      9.67900037765503,
+      7.686369180679321
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w08.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W08_Brown",
+    "inGameName": "Land_House_1W08_Brown",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, brown, rasta, rhasta, rhasta_house, jamaica_house",
+    "dimensionsVisual": [
+      13.877140045166016,
+      9.67900037765503,
+      7.5835206508636475
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w08_brown.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W09",
+    "inGameName": "Land_House_1W09",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, christmas_house, small_green, green, christmas",
+    "dimensionsVisual": [
+      11.98019552230835,
+      8.7305006980896,
+      10.109859943389893
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w09.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W09_Yellow",
+    "inGameName": "Land_House_1W09_Yellow",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, yellow, small_yellow",
+    "dimensionsVisual": [
+      11.713409900665283,
+      8.7305006980896,
+      10.544966697692871
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w09_yellow.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W10",
+    "inGameName": "Land_House_1W10",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, gun_house_yellow, gun_house, blue_trimmed",
+    "dimensionsVisual": [
+      12.386690616607666,
+      8.080210208892822,
+      6.476640462875366
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w10.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W10_Brown",
+    "inGameName": "Land_House_1W10_Brown",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, gun_house_below, gun_house, blue_trimmed",
+    "dimensionsVisual": [
+      12.386690616607666,
+      8.080210208892822,
+      6.476640462875366
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w10_brown.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W11",
+    "inGameName": "Land_House_1W11",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, barn_house, yellow, scope_house, barn, two_door",
+    "dimensionsVisual": [
+      13.547890663146973,
+      10.925577402114868,
+      10.84183120727539
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w11.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W12",
+    "inGameName": "Land_House_1W12",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, grannys_house, grandamas_house, granny, grandma, yellow, two_door, food_house",
+    "dimensionsVisual": [
+      13.393781185150146,
+      9.88802981376648,
+      15.898900032043457
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w12.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_1W12_Brown",
+    "inGameName": "Land_House_1W12_Brown",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, wooden, brown, grannys_house, grandamas_house, granny, grandma, two_door, food_house",
+    "dimensionsVisual": [
+      13.44892168045044,
+      9.91303038597107,
+      15.939600944519043
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_1w12_brown.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_2B01",
+    "inGameName": "Land_House_2B01",
+    "category": "structures",
+    "searchTags": "house, residential, building, 2 floor, 2 story, brick, two_story_beige, two_story, two_door yellow",
+    "dimensionsVisual": [
+      11.515720844268799,
+      12.883240222930908,
+      11.607050895690918
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2b01.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_2B02",
+    "inGameName": "Land_House_2B02",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, brick, orange_brick, municipal, two_door",
+    "dimensionsVisual": [
+      25.3070011138916,
+      16.469350337982178,
+      18.124420166015625
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2b02.jpg",
+    "front_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B02_front.png?raw=true",
+    "minus_90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B02_minus_90.png?raw=true",
+    "90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B02_90.png?raw=true",
+    "back_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B02_back.png?raw=true",
+    "top_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B02_top.png?raw=true"
+  },
+  {
+    "objectName": "Land_House_2B03",
+    "inGameName": "Land_House_2B03",
+    "category": "structures",
+    "searchTags": "house, residential, building, 2 floor, 2 story, brick, piano_house, piano, three_door",
+    "dimensionsVisual": [
+      17.904476165771484,
+      16.1298508644104,
+      22.161901473999023
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2b03.jpg",
+    "front_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B03.png?raw=true",
+    "minus_90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B03_minus_90.png?raw=true",
+    "90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B03_90.png?raw=true",
+    "back_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B03_back.png?raw=true",
+    "top_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B03_top.png?raw=true"
+  },
+  {
+    "objectName": "Land_House_2B04",
+    "inGameName": "Land_House_2B04",
+    "category": "structures",
+    "searchTags": "house, residential, building, 1 floor, 1 story, brick, arched, red, municipal, two_door",
+    "dimensionsVisual": [
+      18.74738121032715,
+      13.746491432189941,
+      17.495441436767578
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2b04.jpg",
+    "front_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B04_FRONT.png?raw=true",
+    "minus_90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B04_MINUS_90.png?raw=true",
+    "90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B04_90.png?raw=true",
+    "back_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B04_BACK.png?raw=true",
+    "top_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2B04_TOP.png?raw=true"
+  },
+  {
+    "objectName": "Land_House_2W01",
+    "inGameName": "Land_House_2W01",
+    "category": "structures",
+    "searchTags": "house, residential, building, 2 floor, 2 story, wooden, attic_house, two_tone_brown",
+    "dimensionsVisual": [
+      16.347530364990234,
+      10.614350318908691,
+      10.175470352172852
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2w01.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_2W02",
+    "inGameName": "Land_House_2W02",
+    "category": "structures",
+    "searchTags": "house, residential, building, 2 floor, 2 story, wooden, green_two_story, moustache_house, mustache_house, green_mustache, moustache, green two_story, one_door",
+    "dimensionsVisual": [
+      15.635510921478271,
+      13.069630146026611,
+      10.773221015930176
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2w02.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  },
+  {
+    "objectName": "Land_House_2W03",
+    "inGameName": "Land_House_2W03",
+    "category": "structures",
+    "searchTags": "house, residential, building, 2 floor, 2 story, wooden, green_mansion, double_green_house, two_story_green_house",
+    "dimensionsVisual": [
+      21.00400161743164,
+      16.141210556030273,
+      11.516940593719482
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2w03.jpg",
+    "front_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_front.png?raw=true",
+    "minus_90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_minus_90.png?raw=true",
+    "90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_90.png?raw=true",
+    "back_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_back.png?raw=true",
+    "top_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_top.png?raw=true"
+  },
+  {
+    "objectName": "Land_House_2W03_Brown",
+    "inGameName": "Land_House_2W03_Brown",
+    "category": "structures",
+    "searchTags": "house, residential, building, 2 floor, 2 story, wooden, brown, brown_mansion, double_brown_house, two_story_brown_house",
+    "dimensionsVisual": [
+      21.00400161743164,
+      16.141210556030273,
+      11.516940593719482
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2w03_brown.jpg",
+    "front_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_Brown_front.png?raw=true",
+    "minus_90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_Brown_minus_90.png?raw=true",
+    "90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_Brown_90.png?raw=true",
+    "back_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_Brown_back.png?raw=true",
+    "top_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W03_Brown_top.png?raw=true"
+  },
+  {
+    "objectName": "Land_House_2W04",
+    "inGameName": "Land_House_2W04",
+    "category": "structures",
+    "searchTags": "house, residential, building, 2 floor, 2 story, wooden, red_mansion, double_red_house, two_story_red_house",
+    "dimensionsVisual": [
+      23.877700805664062,
+      16.284400939941406,
+      11.793830394744873
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2w04.jpg",
+    "front_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W04_front.png?raw=true",
+    "minus_90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W04_minus_90.png?raw=true",
+    "90_degree_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W04_90.png?raw=true",
+    "back_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W04_back.png?raw=true",
+    "top_imageUrl": "https://github.com/KingAlobar/houses/blob/main/Land_House_2W04_top.png?raw=true"
+  },
+  {
+    "objectName": "Land_House_2W04_Yellow",
+    "inGameName": "Land_House_2W04_Yellow",
+    "category": "structures",
+    "searchTags": "house, residential, building, 2 floor, 2 story, wooden, yellow, yellow_mansion, double_yellow_house, two_story_yellow_house",
+    "dimensionsVisual": [
+      23.877700805664062,
+      16.284400939941406,
+      11.793830394744873
+    ],
+    "imageUrl": "https://samsobjectfinder.com/images/structures/residential/houses/land_house_2w04_yellow.jpg",
+    "front_imageUrl": "search_front",
+    "minus_90_degree_imageUrl": "search_minus_90",
+    "90_degree_imageUrl": "search_90",
+    "back_imageUrl": "search_back",
+    "top_imageUrl": "search_top"
+  }
+]
